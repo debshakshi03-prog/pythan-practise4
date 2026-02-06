@@ -1,0 +1,7 @@
+num=list(range(10))
+print(num)
+print(num[2])
+num1=list(range(5,12))
+print(num1)
+num2=list(range(5,101,3))
+print(num2)
